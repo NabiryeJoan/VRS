@@ -1,0 +1,1 @@
+<?php // Display receipt info here ?>
